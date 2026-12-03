@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:45:03.938208+00:00",
+  "updated_at": "2026-12-03T12:00:03.914322+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -43,7 +43,7 @@
       "price": 3510,
       "currency": "RUB",
       "stocks": {
-        "Москва": 24
+        "Москва": 23
       }
     },
     {
@@ -248,15 +248,6 @@
       "name": "Netcraze Start (NC-1112)",
       "sku": "1000834700",
       "price": 1990,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Starter (NC-1121)",
-      "sku": "1000833622",
-      "price": 1830,
       "currency": "RUB",
       "stocks": {
         "Москва": 100
