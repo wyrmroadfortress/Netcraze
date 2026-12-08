@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:00:02.470199+00:00",
+  "updated_at": "2026-12-08T14:15:03.254462+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -178,7 +178,7 @@
       "price": 1590,
       "currency": "RUB",
       "stocks": {
-        "Москва": 78
+        "Москва": 77
       }
     },
     {
@@ -206,6 +206,15 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Sprinter (NC-3711)",
+      "sku": "1000850825",
+      "price": 9030,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 59
       }
     },
     {
