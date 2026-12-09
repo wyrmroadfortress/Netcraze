@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:15:04.419863+00:00",
+  "updated_at": "2026-12-09T12:30:03.380010+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -89,15 +89,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Explorer 4G (NC-4910)",
-      "sku": "1000834701",
-      "price": 7990,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 1
       }
     },
     {
