@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:15:02.664998+00:00",
+  "updated_at": "2026-12-09T14:30:02.930310+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -110,6 +110,15 @@
       }
     },
     {
+      "name": "Netcraze Hopper (NC-3811)",
+      "sku": "1000850828",
+      "price": 9830,
+      "currency": "RUB",
+      "stocks": {
+        "Удаленные склады": 50
+      }
+    },
+    {
       "name": "Netcraze Hopper SE (NC-3812)",
       "sku": "1000850829",
       "price": 10070,
@@ -188,6 +197,24 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Runner 4G (NC-2212)",
+      "sku": "1000833617",
+      "price": 7190,
+      "currency": "RUB",
+      "stocks": {
+        "Удаленные склады": 10
+      }
+    },
+    {
+      "name": "Netcraze Speedster (NC-3013)",
+      "sku": "1000833621",
+      "price": 6070,
+      "currency": "RUB",
+      "stocks": {
+        "Удаленные склады": 100
       }
     },
     {
