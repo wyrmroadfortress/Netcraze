@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:00:04.092708+00:00",
+  "updated_at": "2026-12-10T08:15:03.271097+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -251,6 +251,15 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Titan SE (NC-4210)",
+      "sku": "1000871400",
+      "price": 19190,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 20
       }
     },
     {
