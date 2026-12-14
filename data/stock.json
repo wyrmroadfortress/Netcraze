@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:15:03.263595+00:00",
+  "updated_at": "2026-12-14T10:30:02.736395+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -106,7 +106,7 @@
       "price": 9830,
       "currency": "RUB",
       "stocks": {
-        "Москва": 100
+        "Москва": 95
       }
     },
     {
@@ -179,15 +179,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Runner 4G (NC-2212)",
-      "sku": "1000833617",
-      "price": 7190,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 10
       }
     },
     {
