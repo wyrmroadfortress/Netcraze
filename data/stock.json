@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:00:02.935705+00:00",
+  "updated_at": "2026-12-15T03:15:03.203107+00:00",
   "products": [
     {
       "name": "Netcraze Atlas SE (NC-4310)",
@@ -206,15 +206,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 1
-      }
-    },
-    {
-      "name": "Netcraze Ultra (NC-1812)",
-      "sku": "1000833618",
-      "price": 16470,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 3
       }
     },
     {
