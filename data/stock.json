@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:15:03.300461+00:00",
+  "updated_at": "2026-12-15T08:30:02.716916+00:00",
   "products": [
     {
       "name": "Netcraze Atlas SE (NC-4310)",
@@ -50,6 +50,15 @@
       "name": "Netcraze Carrier (NC-1721)",
       "sku": "1000850822",
       "price": 3670,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Challenger (NC-3910)",
+      "sku": "1000849931",
+      "price": 6950,
       "currency": "RUB",
       "stocks": {
         "Москва": 100
