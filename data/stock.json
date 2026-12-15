@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:30:02.764421+00:00",
+  "updated_at": "2026-12-15T07:45:02.952844+00:00",
   "products": [
     {
       "name": "Netcraze Atlas SE (NC-4310)",
@@ -197,15 +197,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Titan SE (NC-4210)",
-      "sku": "1000871400",
-      "price": 19190,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 1
       }
     },
     {
