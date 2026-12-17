@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:45:02.728165+00:00",
+  "updated_at": "2026-12-17T07:00:02.930361+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -137,15 +137,6 @@
       }
     },
     {
-      "name": "Netcraze Launcher (NC-1221)",
-      "sku": "1000850819",
-      "price": 2230,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 18
-      }
-    },
-    {
       "name": "Netcraze 2.5G Switch 5 (NS-1005M)",
       "sku": "1000888900",
       "price": 3510,
@@ -223,7 +214,7 @@
       "price": 6070,
       "currency": "RUB",
       "stocks": {
-        "Москва": 29
+        "Москва": 24
       }
     },
     {
