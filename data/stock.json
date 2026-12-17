@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:15:02.731697+00:00",
+  "updated_at": "2026-12-17T08:30:02.869076+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -134,6 +134,15 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 82
+      }
+    },
+    {
+      "name": "Netcraze Launcher (NC-1221)",
+      "sku": "1000850819",
+      "price": 2230,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 18
       }
     },
     {
