@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:00:02.795171+00:00",
+  "updated_at": "2026-12-18T13:15:04.226589+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -43,7 +43,7 @@
       "price": 3510,
       "currency": "RUB",
       "stocks": {
-        "Москва": 28
+        "Москва": 33
       }
     },
     {
@@ -89,15 +89,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Explorer 4G (NC-4910)",
-      "sku": "1000834701",
-      "price": 7990,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 4
       }
     },
     {
@@ -205,7 +196,7 @@
       "price": 6070,
       "currency": "RUB",
       "stocks": {
-        "Москва": 13
+        "Москва": 8
       }
     },
     {
@@ -215,15 +206,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Sprinter (NC-3711)",
-      "sku": "1000850825",
-      "price": 9030,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 10
       }
     },
     {
@@ -277,7 +259,7 @@
       "price": 16470,
       "currency": "RUB",
       "stocks": {
-        "Москва": 100
+        "Москва": 22
       }
     },
     {
