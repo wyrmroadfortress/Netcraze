@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:00:03.273937+00:00",
+  "updated_at": "2026-12-21T03:15:02.892599+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -107,15 +107,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Hopper (NC-3811)",
-      "sku": "1000850828",
-      "price": 9830,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 5
       }
     },
     {
