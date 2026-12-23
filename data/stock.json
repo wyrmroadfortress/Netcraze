@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:00:02.708458+00:00",
+  "updated_at": "2026-12-23T13:15:02.720549+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -35,6 +35,15 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Buddy 5 (NC-3311)",
+      "sku": "1000849933",
+      "price": 3510,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 24
       }
     },
     {
@@ -83,6 +92,15 @@
       }
     },
     {
+      "name": "Netcraze Explorer 4G (NC-4910)",
+      "sku": "1000834701",
+      "price": 7990,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 50
+      }
+    },
+    {
       "name": "Netcraze Extra (NC-1714)",
       "sku": "1000850821",
       "price": 3990,
@@ -106,7 +124,16 @@
       "price": 9830,
       "currency": "RUB",
       "stocks": {
-        "Москва": 9
+        "Москва": 95
+      }
+    },
+    {
+      "name": "Netcraze Launcher (NC-1221)",
+      "sku": "1000850819",
+      "price": 2230,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 64
       }
     },
     {
@@ -169,7 +196,16 @@
       "price": 7190,
       "currency": "RUB",
       "stocks": {
-        "Москва": 24
+        "Москва": 64
+      }
+    },
+    {
+      "name": "Netcraze Speedster (NC-3013)",
+      "sku": "1000833621",
+      "price": 6070,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 100
       }
     },
     {
@@ -179,6 +215,15 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Sprinter (NC-3711)",
+      "sku": "1000850825",
+      "price": 9030,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 95
       }
     },
     {
@@ -218,12 +263,21 @@
       }
     },
     {
+      "name": "Netcraze Titan SE (NC-4210)",
+      "sku": "1000871400",
+      "price": 19190,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 60
+      }
+    },
+    {
       "name": "Netcraze Ultra (NC-1812)",
       "sku": "1000833618",
       "price": 16470,
       "currency": "RUB",
       "stocks": {
-        "Москва": 13
+        "Москва": 100
       }
     },
     {
