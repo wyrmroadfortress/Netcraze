@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:45:02.274348+00:00",
+  "updated_at": "2026-12-23T23:00:02.488795+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -270,15 +270,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 50
-      }
-    },
-    {
-      "name": "Netcraze Ultra (NC-1812)",
-      "sku": "1000833618",
-      "price": 16470,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 100
       }
     },
     {
