@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:00:02.859552+00:00",
+  "updated_at": "2026-12-23T11:15:03.383740+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -35,15 +35,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Buddy 5 (NC-3311)",
-      "sku": "1000849933",
-      "price": 3510,
-      "currency": "RUB",
-      "stocks": {
-        "Удаленные склады": 24
       }
     },
     {
@@ -92,15 +83,6 @@
       }
     },
     {
-      "name": "Netcraze Explorer 4G (NC-4910)",
-      "sku": "1000834701",
-      "price": 7990,
-      "currency": "RUB",
-      "stocks": {
-        "Удаленные склады": 34
-      }
-    },
-    {
       "name": "Netcraze Extra (NC-1714)",
       "sku": "1000850821",
       "price": 3990,
@@ -124,8 +106,7 @@
       "price": 9830,
       "currency": "RUB",
       "stocks": {
-        "Москва": 9,
-        "Удаленные склады": 30
+        "Москва": 9
       }
     },
     {
@@ -188,17 +169,7 @@
       "price": 7190,
       "currency": "RUB",
       "stocks": {
-        "Москва": 24,
-        "Удаленные склады": 40
-      }
-    },
-    {
-      "name": "Netcraze Speedster (NC-3013)",
-      "sku": "1000833621",
-      "price": 6070,
-      "currency": "RUB",
-      "stocks": {
-        "Удаленные склады": 100
+        "Москва": 24
       }
     },
     {
@@ -208,15 +179,6 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
-      }
-    },
-    {
-      "name": "Netcraze Sprinter (NC-3711)",
-      "sku": "1000850825",
-      "price": 9030,
-      "currency": "RUB",
-      "stocks": {
-        "Удаленные склады": 86
       }
     },
     {
@@ -261,8 +223,7 @@
       "price": 19190,
       "currency": "RUB",
       "stocks": {
-        "Москва": 10,
-        "Удаленные склады": 60
+        "Москва": 10
       }
     },
     {
