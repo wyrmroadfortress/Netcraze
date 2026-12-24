@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:00:02.570983+00:00",
+  "updated_at": "2026-12-24T22:15:03.300172+00:00",
   "products": [
     {
       "name": "Netcraze 4G (NC-1213)",
@@ -106,7 +106,7 @@
       "price": 14070,
       "currency": "RUB",
       "stocks": {
-        "Москва": 75
+        "Москва": 77
       }
     },
     {
@@ -143,6 +143,15 @@
       "currency": "RUB",
       "stocks": {
         "Москва": 100
+      }
+    },
+    {
+      "name": "Netcraze Orbiter 7 (NAP-730)",
+      "sku": "1000875928",
+      "price": 10790,
+      "currency": "RUB",
+      "stocks": {
+        "Москва": 24
       }
     },
     {
@@ -251,7 +260,7 @@
       "price": 19190,
       "currency": "RUB",
       "stocks": {
-        "Москва": 50
+        "Москва": 51
       }
     },
     {
