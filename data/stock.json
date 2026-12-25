@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-25T09:30:01.772343+00:00",
+  "updated_at": "2026-12-25T09:45:07.369088+00:00",
   "products": [
-    {
-      "name": "Netcraze 4G (NC-1213)",
-      "sku": "1000850818",
-      "price": 2630,
-      "currency": "RUB",
-      "stocks": {
-        "Москва": 21
-      }
-    },
     {
       "name": "Netcraze Atlas SE (NC-4310)",
       "sku": "1000875681",
